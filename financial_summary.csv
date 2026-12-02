@@ -1,0 +1,3 @@
+model,n_test_appointments,TN,FP,FN,TP,total_financial_value,avg_value_per_appointment,total_improvement_vs_baseline,improvement_per_appointment,pct_reduction_in_losses,illustrative_annual_volume,projected_annual_value,projected_annual_savings_vs_baseline
+baseline,120,93,0,27,0,-3240,-27.0,0.0,0.0,0.0,10000,-270000.0,0.0
+v1,120,86,7,7,20,-1260,-10.5,1980.0,16.5,61.111111111111114,10000,-105000.0,165000.0
